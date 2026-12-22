@@ -91,6 +91,10 @@ curl -X POST http://localhost:1880/shelly/toggle
 - [victron-influxdb](https://github.com/lubosstrejcek/victron-influxdb) - InfluxDB configuration
 - [victron-grafana](https://github.com/lubosstrejcek/victron-grafana) - Grafana dashboards
 
+## Support
+
+If this project saves you time, you can support its development with a coffee: [buymeacoffee.com/lubosstrejcek](https://buymeacoffee.com/lubosstrejcek).
+
 ## License
 
 MIT License
